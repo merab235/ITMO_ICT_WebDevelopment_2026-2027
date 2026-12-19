@@ -89,3 +89,10 @@ class WarriorUpdateAPIView(generics.UpdateAPIView):
     """Редактирование воина (PUT и PATCH)."""
     serializer_class = WarriorUpdateSerializer
     queryset = Warrior.objects.all()
+
+
+
+class WarriorCreateAPIView(generics.CreateAPIView):
+    """Создание воина (для формы во Vue)."""
+    serializer_class = WarriorUpdateSerializer
+    queryset = Warrior.objects.all()
